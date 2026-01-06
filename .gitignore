@@ -1,0 +1,12 @@
+/docs/
+
+# IAR / build artifacts (optional)
+**/IAR_files/Debug/
+**/IAR_files/settings/
+*.dep
+*.ewd
+*.ewp
+*.eww
+
+# PowerPoint temporary files
+/PPT
